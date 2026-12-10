@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-10",
   "shows": [
     {
       "name": "Temptation Island VIP",
@@ -361,6 +361,16 @@
           "id": "love-island-vip-s3-e20",
           "number": 20,
           "availableOn": "2026-11-25"
+        },
+        {
+          "id": "love-island-vip-s3-e25",
+          "number": 25,
+          "availableOn": "2026-12-09"
+        },
+        {
+          "id": "love-island-vip-s3-e26",
+          "number": 26,
+          "availableOn": "2026-12-09"
         }
       ]
     },
@@ -1216,6 +1226,36 @@
           "id": "promihof-s2-e12",
           "number": 12,
           "availableOn": "2026-11-26"
+        },
+        {
+          "id": "promihof-s2-e13",
+          "number": 13,
+          "availableOn": "2026-12-03"
+        },
+        {
+          "id": "promihof-s2-e14",
+          "number": 14,
+          "availableOn": "2026-12-03"
+        },
+        {
+          "id": "promihof-s2-e15",
+          "number": 15,
+          "availableOn": "2026-12-10"
+        },
+        {
+          "id": "promihof-s2-e16",
+          "number": 16,
+          "availableOn": "2026-12-10"
+        },
+        {
+          "id": "promihof-s2-e17",
+          "number": 17,
+          "availableOn": "2026-12-17"
+        },
+        {
+          "id": "promihof-s2-e18",
+          "number": 18,
+          "availableOn": "2026-12-17"
         }
       ]
     },
@@ -1290,6 +1330,31 @@
           "id": "bachelorette-schweiz-s11-e1",
           "number": 1,
           "availableOn": "2026-11-05"
+        },
+        {
+          "id": "bachelorette-schweiz-s11-e2",
+          "number": 2,
+          "availableOn": "2026-11-12"
+        },
+        {
+          "id": "bachelorette-schweiz-s11-e3",
+          "number": 3,
+          "availableOn": "2026-11-19"
+        },
+        {
+          "id": "bachelorette-schweiz-s11-e4",
+          "number": 4,
+          "availableOn": "2026-11-26"
+        },
+        {
+          "id": "bachelorette-schweiz-s11-e5",
+          "number": 5,
+          "availableOn": "2026-12-03"
+        },
+        {
+          "id": "bachelorette-schweiz-s11-e6",
+          "number": 6,
+          "availableOn": "2026-12-10"
         }
       ]
     },
@@ -1464,6 +1529,70 @@
           "id": "forsthaus-germany-s4-e22",
           "number": 22,
           "availableOn": "2027-01-29"
+        }
+      ]
+    },
+    {
+      "name": "Virgin Island – Unberührt im Paradies",
+      "platform": "RTL+ Premium",
+      "season": "Staffel 1",
+      "episodes": [
+        {
+          "id": "virgin-island-s1-e1",
+          "number": 1,
+          "availableOn": "2026-11-25"
+        },
+        {
+          "id": "virgin-island-s1-e2",
+          "number": 2,
+          "availableOn": "2026-12-02"
+        },
+        {
+          "id": "virgin-island-s1-e3",
+          "number": 3,
+          "availableOn": "2026-12-09"
+        },
+        {
+          "id": "virgin-island-s1-e4",
+          "number": 4,
+          "availableOn": "2026-12-16"
+        },
+        {
+          "id": "virgin-island-s1-e5",
+          "number": 5,
+          "availableOn": "2026-12-23"
+        },
+        {
+          "id": "virgin-island-s1-e6",
+          "number": 6,
+          "availableOn": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "name": "Reality Backpackers",
+      "platform": "Joyn+",
+      "season": "Staffel 4",
+      "episodes": [
+        {
+          "id": "reality-backpackers-s4-e1",
+          "number": 1,
+          "availableOn": "2026-12-08"
+        },
+        {
+          "id": "reality-backpackers-s4-e2",
+          "number": 2,
+          "availableOn": "2026-12-08"
+        },
+        {
+          "id": "reality-backpackers-s4-e3",
+          "number": 3,
+          "availableOn": "2026-12-15"
+        },
+        {
+          "id": "reality-backpackers-s4-e4",
+          "number": 4,
+          "availableOn": "2026-12-15"
         }
       ]
     }
